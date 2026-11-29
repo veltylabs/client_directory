@@ -51,10 +51,11 @@ func NewPatientStep(d view.BrowserDeps) *PatientStep {
 // Render devuelve el paso; choose se llama con el id y el nombre del paciente elegido.
 func (s *PatientStep) Render(choose func(id, name string)) *Element {
 	s.choose = choose
+	s.result = NewNodes()
 	return h.Div().Child(
 		h.P().Attr("role", "alert").BindText(s.errMsg),
 		field(textDocumentNumber, "patient-document", "text", s.document),
-		button(textSearchPatient, s.search),
+		button("patient-search", textSearchPatient, s.search),
 		h.Div().BindChildren(s.result),
 	)
 }
@@ -103,7 +104,7 @@ func (s *PatientStep) registerForm() *Element {
 		field(textFullName, "patient-name", "text", s.name),
 		field(textPhone, "patient-phone", "tel", s.phone),
 		field(textEmail, "patient-email", "email", s.email),
-		button(textRegisterNew, s.register),
+		button("patient-register", textRegisterNew, s.register),
 	)
 }
 
@@ -127,7 +128,7 @@ func (s *PatientStep) showCard(p clientdirectory.Client) {
 	s.result.Set([]*Element{h.Div().Child(
 		h.Strong().Text(p.Name),
 		h.P().Text(p.Phone),
-		button(textUseThisPatient, func() { s.choose(p.Id, p.Name) }),
+		button("patient-continue", textUseThisPatient, func() { s.choose(p.Id, p.Name) }),
 	)})
 }
 
@@ -135,6 +136,6 @@ func field(label lang.Text, name, kind string, value *SignalString) *Element {
 	return h.Label().Text(lang.Translate(label).String()).Child(h.Input(kind).Attr("name", name).Bind(value))
 }
 
-func button(label lang.Text, run func()) *Element {
-	return h.Button().Attr("type", "button").Text(lang.Translate(label).String()).OnClick(func(Event) { run() })
+func button(name string, label lang.Text, run func()) *Element {
+	return h.Button().Attr("type", "button").Attr("name", name).Text(lang.Translate(label).String()).OnClick(func(Event) { run() })
 }
