@@ -3,7 +3,7 @@ module github.com/veltylabs/client_directory
 go 1.26.8
 
 require (
-	webtyp.com/components v0.8.84
+	webtyp.com/components v0.8.85
 	webtyp.com/country v0.0.2
 	webtyp.com/crud v0.0.21
 	webtyp.com/ddl v0.0.59
@@ -11,7 +11,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.6
 	webtyp.com/lang v0.1.24
-	webtyp.com/model v0.2.27
+	webtyp.com/model v0.2.29
 	webtyp.com/orm v0.12.45
 	webtyp.com/router v0.5.11
 	webtyp.com/storage v0.2.8
