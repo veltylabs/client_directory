@@ -27,13 +27,13 @@ require (
 	webtyp.com/color v0.1.6 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.21 // indirect
+	webtyp.com/crud v0.0.22 // indirect
 	webtyp.com/css v0.4.36 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/ddl v0.0.59 // indirect
 	webtyp.com/definitioncheck v0.0.10 // indirect
 	webtyp.com/deploy v0.2.120 // indirect
-	webtyp.com/devbrowser v0.6.30 // indirect
+	webtyp.com/devbrowser v0.6.32 // indirect
 	webtyp.com/device v0.1.3 // indirect
 	webtyp.com/dom v0.13.34 // indirect
 	webtyp.com/env v0.1.5 // indirect
