@@ -7,7 +7,7 @@ require (
 	webtyp.com/country v0.0.2
 	webtyp.com/crud v0.0.21
 	webtyp.com/ddl v0.0.59
-	webtyp.com/dom v0.13.34
+	webtyp.com/dom v0.13.35
 	webtyp.com/events v0.1.15
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.34
