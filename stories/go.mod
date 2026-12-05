@@ -7,8 +7,8 @@ replace github.com/veltylabs/client_directory => ../
 require (
 	github.com/veltylabs/client_directory v0.1.129
 	webtyp.com/apptest v0.0.10
-	webtyp.com/components v0.8.85
-	webtyp.com/widget v0.6.58
+	webtyp.com/components v0.8.86
+	webtyp.com/widget v0.6.59
 )
 
 require (
@@ -73,4 +73,5 @@ require (
 	webtyp.com/unixid v0.3.1 // indirect
 	webtyp.com/view v0.6.95 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
+	webtyp.com/widgetstyle v0.0.2 // indirect
 )
