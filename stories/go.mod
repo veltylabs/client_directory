@@ -5,7 +5,7 @@ go 1.27.4
 replace github.com/veltylabs/client_directory => ../
 
 require (
-	github.com/veltylabs/client_directory v0.1.137
+	github.com/veltylabs/client_directory v0.1.138
 	webtyp.com/apptest v0.0.11
 	webtyp.com/components v0.8.87
 	webtyp.com/widget v0.6.60
@@ -71,7 +71,7 @@ require (
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.1 // indirect
-	webtyp.com/view v0.6.117 // indirect
+	webtyp.com/view v0.6.118 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 	webtyp.com/widgetstyle v0.0.2 // indirect
 )
