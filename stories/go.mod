@@ -6,7 +6,7 @@ replace github.com/veltylabs/client_directory => ../
 
 require (
 	github.com/veltylabs/client_directory v0.1.145
-	webtyp.com/apptest v0.0.12
+	webtyp.com/apptest v0.0.13
 	webtyp.com/components v0.8.95
 	webtyp.com/widget v0.6.60
 )
